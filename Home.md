@@ -13,11 +13,11 @@ ___
 
 ## Sommaire
 
-* [UI-UX Design](https://github.com/seeren-training/UI-UX/wiki/01)
+* [UX/UI Design](https://github.com/seeren-training/UI-UX/wiki/01)
 * [Strategy](https://github.com/seeren-training/UI-UX/wiki/02)
 * [Scope](https://github.com/seeren-training/UI-UX/wiki/03)
 * [Structure](https://github.com/seeren-training/UI-UX/wiki/04)
 * [Skeleton](https://github.com/seeren-training/UI-UX/wiki/05)
-* [Plan](https://github.com/seeren-training/UI-UX/wiki/06)
+* [Surface](https://github.com/seeren-training/UI-UX/wiki/06)
 
 ___
